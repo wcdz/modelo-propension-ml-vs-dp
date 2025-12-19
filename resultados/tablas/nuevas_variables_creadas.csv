@@ -1,0 +1,8 @@
+Variable,Tipo,Descripción
+payment_discipline_score,Numérica continua,Score ponderado de pagos atrasados
+premium_to_income_ratio,Numérica continua,Proporción prima/ingreso
+customer_age_years,Numérica continua,Edad del cliente en años
+payment_consistency,Numérica continua,Densidad de pagos en el tiempo
+total_late_payments,Numérica discreta,Suma total de pagos atrasados
+high_risk_flag,Categórica binaria,Indicador de alto riesgo (0/1)
+underwriting_category,Categórica ordinal,Categoría de calidad crediticia
